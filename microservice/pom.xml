@@ -1,0 +1,19 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.skyscanner</groupId>
+    <artifactId>hoen-scanner</artifactId>
+    <version>1.0</version>
+
+    <properties>
+        <java.version>19</java.version>
+        <dropwizard.version>4.0.0</dropwizard.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.dropwizard</groupId>
+            <artifactId>dropwizard-core</artifactId>
+            <version>${dropwizard.version}</version>
+        </dependency>
+    </dependencies>
+</project>
